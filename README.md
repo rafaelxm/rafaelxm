@@ -36,5 +36,5 @@ MBA em Engenharia de Dados (FIAP) · MBA em Inteligência de Negócios (UFRJ) ·
 ### Onde me encontrar
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-rafaelxm.github.io-0ba376?style=flat-square)](https://rafaelxm.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Miranda-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelxmiranda/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafael%20Miranda-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafael-xavier-miranda/)
 [![Email](https://img.shields.io/badge/Email-rafaelxm%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rafaelxm@gmail.com)
